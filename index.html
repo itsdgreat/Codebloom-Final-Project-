@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=-0.1"/>
+<title>Code bloom Final Project| Newsletter sign-up form with success message</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="thanks.html">
+<body>
+   <img class="align" src="img.jpg" alt="#">
+   
+    <div id="container">
+     <div  class="align" id="font">
+    <h2>Stay updated!</h2>
+    <p>Join 60,000+ product managers receiving monthly updates on:</p><br>
+    
+
+<ul class="circle-check">
+<li> <span class="obj">Product discovery and building what matters.</span></li><br>
+ <li><span class="obj">Measuring to ensure updates are a success.</span></li><br>
+<li><span class="obj">And much more.</span></li><br><br><br>    
+</ul>
+</div>
+
+
+<form id="Email" action="thanks.html">
+<p><b>Email address</b></p>
+
+<input type="email" class="Email"  placeholder="Enter your E.mail Address" required ><br><br></p>
+<a href="thanks.html"><button  class="subscribe" type="submit">Subscribe to monthly newsletter</button></a>
+</form>
+
+ </div>
+ <script src="script.js">
+    const emailInput = document.getElementById('email');
+const errorMessage = document.getElementById('error-message');
+const form = document.getElementById('subscribe-form');
+
+function validateEmail() {
+    const emailValue = emailInput.value.trim();
+    const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+
+    if (emailRegex.test(emailValue)) {
+        errorMessage.style.display = 'block';
+        errorMessage.innerHTML = '<strong>Invalid email!</strong>';
+        return true;
+    } else {
+        errorMessage.style.display = 'none';
+        return true; // Note: this appears to be a bug in the original code
+    }
+}
+
+emailInput.addEventListener('blur', validateEmail);
+
+form.addEventListener('submit', (e) => {
+    e.preventDefault(); // Prevent form from submitting by default
+
+    if (validateEmail()) {
+        window.location.replace('successMsg.html');
+    } else {
+        console.log('Invalid email');
+    }
+});
+ </script>
+ 
+</body>
+</html>

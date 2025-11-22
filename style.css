@@ -1,0 +1,176 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+/* @media only screen and(min-width: 720px){}*/
+
+body{
+    background:hsl(235, 18%, 26%);
+    font-optical-sizing: auto;    
+    height:557px;
+    width:185px;
+    margin-bottom:5em;
+    font-family:"Roboto" Tahoma;
+    font-weight:700;
+    font-size: normal;
+    justify-content:center;
+    align-items:center;
+}
+
+/* @media only screen and(max-width: 1024px){} */
+  body{
+    background:hsl(235, 18%, 26%);
+    font-optical-sizing:auto;    
+    height:70%;
+    margin-bottom:5%;
+    font-family: "Roboto" Tahoma;
+    font-weight:700;
+    font-size: normal;
+    justify-content:center;
+    align-items:center;
+}  
+
+#container{
+    background:white;
+    width:120%;
+    height:90%;
+    position: absolute;
+    margin:20px;
+    padding-left:20px;
+    padding-right:20%;
+    padding-bottom: 2px;
+    border-radius:5px;
+    margin-top:0;
+    margin-bottom:20em;
+    
+}
+
+.align{
+    align-items:center;
+    justify-content: center;
+    margin-top:0;
+    font-family:"Roboto" Tahoma;
+    position: relative;
+}
+
+.subscribe{
+    margin-bottom:5em;
+    width:20rem;
+    background:hsl(234, 29%, 20%);
+    color: white;
+    border:none;
+    border-radius:5px;
+    height:3rem;
+    margin-left:20px;        
+}
+
+.subscribe:active{
+   background-image: linear-gradient( to right,#ff3e7f,#ff9500); 
+   transform-scale:(1.05);
+}
+
+#errorMsg {
+  transition: 0.3s ease;
+}
+
+.obj{
+    margin-right:5em;
+}
+
+#Email{
+    width:15rem;
+    border-line:5px;
+    border-radius:5px;
+    background: white;
+    height:3rem;
+    margin-left: 20px;
+    padding-left:5px;
+}
+
+.Email{
+    width:15rem;
+    border-line:5px;
+    border-radius:5px;
+    background: white;
+    height:3rem;
+    margin-left: 20px;
+    padding-left:70px;
+    height:3em;
+} 
+
+.circle-check{
+    margin-left:2px;
+}
+
+.circle-check li{
+    list-style:none;
+    position: relative;
+    padding-right:50;
+    padding-left:35px;
+    padding-bottom:10px;
+    margin-right:20px;
+}
+
+.circle-check li::before {
+   content:"✓";
+   position: absolute;
+   display:flex;
+   top:0em;
+   left:0;
+   color:white;
+   background:hsl(4, 100%, 67%);
+   width: 20px;
+   height: 25px;
+   margin-bottom:5em;
+   border-radius:50px;
+   margin-right:25em;
+   padding-left:0.5px;
+   align-items: center;
+   justify-content:center;
+   font-size:14px;
+   font-weight:bold;  
+}
+
+.text{
+    border-right:2rem;
+    padding-left:2rem;
+}
+
+
+#font{
+margin-right:5em;
+}
+
+img{
+    flex:1;
+    display: flex;
+    width:31em;
+    height: 20em;
+    background: white;
+    padding:1em;
+    margin-top:20em;
+    margin-left:20px;
+    margin-bottom:0;
+    border-radius:5px;
+}
+
+button{
+    height:3rem;
+    margin-left:20px;    
+}
+
+#thanks{
+    background:white;
+    border-radius:20px;
+    margin:20px;
+    width:25em;
+    padding-bottom:3em;
+    padding-top:3em;
+    position: absolute;
+}
+
+.thank{
+   margin-left:30rem;
+   border-left:50em;
+   
+} 
